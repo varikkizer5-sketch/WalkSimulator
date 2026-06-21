@@ -10,8 +10,8 @@ using UnityEngine.InputSystem.Controls;
 using UnityEngine.Serialization;
 using UnityEngine.UI;
 using WalkSimulator.Animators;
+using WalkSimulator.Classic;
 using WalkSimulator.Rigging;
-using WalkSimulatorClassic;
 
 namespace WalkSimulator.Menus;
 

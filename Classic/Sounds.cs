@@ -1,4 +1,4 @@
-﻿namespace WalkSimulatorClassic
+﻿namespace WalkSimulator.Classic
 {
     public static class Sounds
     {
